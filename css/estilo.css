@@ -1,0 +1,32 @@
+:root { --asfalto: #22262b; --amarelo: #f2b705; }
+body { font-family: "Barlow", sans-serif; line-height: 1.5; }   
+h1, h2, h3, h4, h5, h6 { font-family: "Barlow Condensed", sans-serif; line-height: 1.2; }
+
+.pagina { max-width: 1000px; }
+@media (min-width: 992px) {
+  .pagina { border-left: 4px solid var(--asfalto); border-right: 4px solid var(--asfalto); }
+}
+
+.logo { font-family: "Barlow Condensed", sans-serif; font-size: 1.8rem; color: var(--amarelo) !important; }
+.btn-warning { --bs-btn-bg: var(--amarelo); --bs-btn-border-color: var(--amarelo); }
+.nav-pills { --bs-nav-pills-link-active-bg: var(--asfalto); }
+
+.destaque { font-weight: bold; font-size: 1.2rem; color: var(--bs-warning-text-emphasis); }
+.nota { font-style: italic; }
+.text-justify { text-align: justify; }
+
+.link-especial { color: #b00020; font-weight: bold; text-decoration: underline wavy; }
+.link-especial:hover { color: var(--asfalto); background: var(--amarelo); }
+[data-bs-theme="dark"] .link-especial { color: #ff8a80; }
+
+.botao { display: inline-block; background: var(--amarelo); border-radius: 30px; padding: 12px 28px; }
+.botao a { color: var(--asfalto); font-weight: bold; text-decoration: none; }
+#selo { width: 100px; }
+#propaganda iframe { width: 100%; height: 150px; border: 2px dashed var(--asfalto); }
+
+@media (max-width: 991.98px) {
+  .menu-grupo { flex-direction: column; margin-top: 10px; }
+  .menu-grupo > .btn, .menu-grupo > .btn-group { width: 100%; }
+  .menu-grupo > .btn-group > .btn { width: 100%; }
+  .menu-grupo .btn { border-radius: .375rem !important; margin-bottom: 4px; }
+}

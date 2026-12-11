@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Garagem 68 | Galeria</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div class="container pagina p-0">
+  <header id="topo">
+    <nav class="navbar navbar-expand-lg bg-dark px-3" data-bs-theme="dark">
+      <a class="navbar-brand logo" href="index.html">Garagem 68</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="btn-group menu-grupo ms-lg-auto" role="group" aria-label="Menu principal">
+          <a class="btn btn-outline-warning" href="index.html">Início</a>
+          <div class="btn-group" role="group">
+            <button type="button" class="btn btn-outline-warning dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Estoque</button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="estoque.html">Ver todo o estoque</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="estoque.html#suvs">SUVs</a></li>
+              <li><a class="dropdown-item" href="estoque.html#sedas">Sedãs</a></li>
+              <li><a class="dropdown-item" href="estoque.html#hatches">Hatches</a></li>
+            </ul>
+          </div>
+          <a class="btn btn-outline-warning" href="servicos.html">Serviços</a>
+          <a class="btn btn-outline-warning active" href="galeria.html">Galeria</a>
+          <a class="btn btn-outline-warning" href="sobre.html">Sobre</a>
+          <a class="btn btn-outline-warning" href="contato.html">Contato</a>
+        </div>
+        <button id="btn-tema" class="btn btn-warning ms-lg-3 mt-2 mt-lg-0" type="button">Tema escuro</button>
+      </div>
+    </nav>
+  </header>
+  <main class="p-3 p-md-4">
+    <h1>Galeria</h1>
+    <div id="carrossel" class="carousel slide mb-4" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carrossel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carrossel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carrossel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active"><img src="img/slide1.svg" class="d-block w-100" alt="SUVs para toda a família"></div>
+        <div class="carousel-item"><img src="img/slide2.svg" class="d-block w-100" alt="Sedãs elegantes e econômicos"></div>
+        <div class="carousel-item"><img src="img/slide3.svg" class="d-block w-100" alt="Hatches ágeis para a cidade"></div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carrossel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carrossel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Próximo</span>
+      </button>
+    </div>
+    <p>Use as setas ou as bolinhas para navegar. Para ver os modelos com preço, acesse o <a class="link-especial" href="estoque.html">estoque</a>.</p>
+  </main>
+  <footer class="bg-dark text-light text-center p-3">
+    <p class="mb-1">&copy; 2026 Garagem 68 &middot; Rio Branco, Acre</p>
+    <p class="mb-0"><a class="link-warning" href="#topo">Voltar ao topo</a></p>
+  </footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

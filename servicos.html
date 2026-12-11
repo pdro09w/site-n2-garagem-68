@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Garagem 68 | Serviços</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div class="container pagina p-0">
+  <header id="topo">
+    <nav class="navbar navbar-expand-lg bg-dark px-3" data-bs-theme="dark">
+      <a class="navbar-brand logo" href="index.html">Garagem 68</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="btn-group menu-grupo ms-lg-auto" role="group" aria-label="Menu principal">
+          <a class="btn btn-outline-warning" href="index.html">Início</a>
+          <div class="btn-group" role="group">
+            <button type="button" class="btn btn-outline-warning dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Estoque</button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="estoque.html">Ver todo o estoque</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="estoque.html#suvs">SUVs</a></li>
+              <li><a class="dropdown-item" href="estoque.html#sedas">Sedãs</a></li>
+              <li><a class="dropdown-item" href="estoque.html#hatches">Hatches</a></li>
+            </ul>
+          </div>
+          <a class="btn btn-outline-warning active" href="servicos.html">Serviços</a>
+          <a class="btn btn-outline-warning" href="galeria.html">Galeria</a>
+          <a class="btn btn-outline-warning" href="sobre.html">Sobre</a>
+          <a class="btn btn-outline-warning" href="contato.html">Contato</a>
+        </div>
+        <button id="btn-tema" class="btn btn-warning ms-lg-3 mt-2 mt-lg-0" type="button">Tema escuro</button>
+      </div>
+    </nav>
+  </header>
+  <!-- Fim do cabeçalho -->
+  <main class="p-3 p-md-4">
+    <h1>Nossos serviços</h1>
+    <p>Passe o mouse (ou toque) nos botões para ver dicas.</p>
+
+    <section class="row g-4">
+      <div class="col-12 col-md-4">
+        <article class="card h-100">
+          <img src="img/carro.svg" class="card-img-top p-3" alt="Carro amarelo">
+          <div class="card-body">
+            <h2 class="card-title h4">Financiamento</h2>
+            <p class="card-text">Parcelas em até 60 meses, com aprovação rápida.</p>
+          </div>
+          <div class="card-footer">
+            <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#modal-simulador">Simular parcelas</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-4">
+        <article class="card h-100">
+          <img src="img/carro.svg" class="card-img-top p-3" alt="Carro amarelo">
+          <div class="card-body">
+            <h2 class="card-title h4">Revisão completa</h2>
+            <p class="card-text">Mecânica, elétrica e laudo cautelar em todos os carros.</p>
+          </div>
+          <div class="card-footer">
+            <a href="contato.html" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-title="Vá para a página de contato">Agendar revisão</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-4">
+        <article class="card h-100">
+          <img src="img/carro.svg" class="card-img-top p-3" alt="Carro amarelo">
+          <div class="card-body">
+            <h2 class="card-title h4">Avaliação do usado</h2>
+            <p class="card-text">Seu carro vale como entrada na troca por outro do estoque.</p>
+          </div>
+          <div class="card-footer">
+            <a href="estoque.html" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-title="Veja os carros disponíveis">Ver estoque</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="modal-simulador" tabindex="-1" aria-labelledby="titulo-modal" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="titulo-modal">Simulador de parcelas</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <label for="sim-valor" class="form-label">Valor do carro (R$)</label>
+          <input type="number" id="sim-valor" class="form-control mb-2" min="0" value="80000">
+          <label for="sim-entrada" class="form-label">Entrada (R$)</label>
+          <input type="number" id="sim-entrada" class="form-control mb-2" min="0" value="20000">
+          <label for="sim-meses" class="form-label">Número de parcelas</label>
+          <select id="sim-meses" class="form-select mb-3">
+            <option>12</option><option>24</option><option>36</option><option selected>48</option><option>60</option>
+          </select>
+          <div id="sim-resultado" class="alert alert-secondary mb-0" role="status">Clique em calcular.</div>
+          <p class="small text-body-secondary mt-2 mb-0">Estimativa sem juros. As condições reais são confirmadas na loja.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+          <button type="button" id="sim-calcular" class="btn btn-warning">Calcular</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="bg-dark text-light text-center p-3">
+    <p class="mb-1">&copy; 2026 Garagem 68 &middot; Rio Branco, Acre</p>
+    <p class="mb-0"><a class="link-warning" href="#topo">Voltar ao topo</a></p>
+  </footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

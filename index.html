@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Garagem 68 | Início</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div class="container pagina p-0">
+  <header id="topo">
+    <nav class="navbar navbar-expand-lg bg-dark px-3" data-bs-theme="dark">
+      <a class="navbar-brand logo" href="index.html">Garagem 68</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="btn-group menu-grupo ms-lg-auto" role="group" aria-label="Menu principal">
+          <a class="btn btn-outline-warning active" href="index.html">Início</a>
+          <div class="btn-group" role="group">
+            <button type="button" class="btn btn-outline-warning dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Estoque</button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="estoque.html">Ver todo o estoque</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="estoque.html#suvs">SUVs</a></li>
+              <li><a class="dropdown-item" href="estoque.html#sedas">Sedãs</a></li>
+              <li><a class="dropdown-item" href="estoque.html#hatches">Hatches</a></li>
+            </ul>
+          </div>
+          <a class="btn btn-outline-warning" href="servicos.html">Serviços</a>
+          <a class="btn btn-outline-warning" href="galeria.html">Galeria</a>
+          <a class="btn btn-outline-warning" href="sobre.html">Sobre</a>
+          <a class="btn btn-outline-warning" href="contato.html">Contato</a>
+        </div>
+        <button id="btn-tema" class="btn btn-warning ms-lg-3 mt-2 mt-lg-0" type="button">Tema escuro</button>
+      </div>
+    </nav>
+  </header>
+  <main class="p-3 p-md-4">
+    <section id="hero" class="row align-items-center text-center text-md-start py-3">
+      <div class="col-md-8">
+        <h1>Garagem 68</h1>
+        <p id="saudacao" class="destaque"></p>
+        <p>Seminovos revisados, com procedência e financiamento facilitado.</p>
+        <div class="botao"><a href="contato.html">Agende um test drive</a></div>
+      </div>
+      <div class="col-md-4 mt-3 mt-md-0">
+        <svg id="selo" viewBox="0 0 120 120" role="img" aria-label="Selo Garagem 68">
+          <circle cx="60" cy="60" r="54" fill="#22262b" stroke="#f2b705" stroke-width="6"/>
+          <text x="60" y="76" text-anchor="middle" font-size="44" font-weight="bold" fill="#f2b705" font-family="Arial">68</text>
+        </svg>
+      </div>
+    </section>
+>
+    <nav class="nav nav-pills flex-wrap border-bottom pb-2 mb-3" aria-label="Seções desta página">
+      <a class="nav-link" href="#sobre">Sobre</a>
+      <a class="nav-link" href="#diferenciais">Diferenciais</a>
+      <a class="nav-link" href="#video">Vídeo</a>
+      <a class="nav-link" href="#processo">Como trabalhamos</a>
+      <a class="nav-link" href="#novidades">Conheça mais</a>
+    </nav>
+
+    <section id="sobre" class="clearfix mb-4">
+      <h2>Sobre nós</h2>
+      <img class="float-md-start me-md-3 mb-2 img-fluid" src="img/carro.svg" alt="Desenho de um carro amarelo" width="260">
+      <p class="text-justify">A Garagem 68 nasceu para tornar a compra de um carro simples e <strong>sem surpresas</strong>. Todo veículo passa por revisão completa antes de ir para o pátio.</p>
+      <p class="nota text-body-secondary">Consulte sempre o valor de referência na <a class="link-especial" href="https://www.fipe.org.br" target="_blank" rel="noopener">tabela FIPE</a>.</p>
+      <p class="text-center">Atendimento de segunda a sábado.</p>
+    </section>
+
+    <section id="diferenciais" class="mb-4">
+      <h2>Nossos diferenciais</h2>
+      <ul class="list-group">
+        <li class="list-group-item">Revisão completa em todos os veículos</li>
+        <li class="list-group-item">Garantia de 90 dias</li>
+        <li class="list-group-item">Financiamento em até 60 meses</li>
+        <li class="list-group-item">Laudo cautelar incluso</li>
+      </ul>
+    </section>
+
+    <section id="video" class="mb-4">
+      <h2>Conheça a loja</h2>
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.youtube.com/embed/-1ot9C__2hsoon2q" title="Vídeo da Garagem 68" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="processo" class="mb-4">
+      <h2>Como trabalhamos</h2>
+      <article>
+        <h3>Da compra à entrega</h3>
+        <h4>Inspeção</h4>
+        <h5>Mecânica e elétrica</h5>
+        <h6>Item por item, com checklist</h6>
+        <p>Só entram na loja carros aprovados em todas as etapas.</p>
+      </article>
+    </section>
+
+    <section id="novidades">
+      <h2>Conheça mais</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-4"><div class="card h-100 text-center"><div class="card-body"><h3 class="h5">Serviços</h3><p>Financiamento, revisão e avaliação do seu usado.</p><a href="servicos.html" class="btn btn-warning">Ver serviços</a></div></div></div>
+        <div class="col-12 col-md-4"><div class="card h-100 text-center"><div class="card-body"><h3 class="h5">Galeria</h3><p>Veja os destaques do pátio em um carrossel.</p><a href="galeria.html" class="btn btn-warning">Ver galeria</a></div></div></div>
+        <div class="col-12 col-md-4"><div class="card h-100 text-center"><div class="card-body"><h3 class="h5">Sobre</h3><p>Nossos números e nossa história.</p><a href="sobre.html" class="btn btn-warning">Conhecer</a></div></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-dark text-light text-center p-3">
+    <p class="mb-1">&copy; 2026 Garagem 68 &middot; Rio Branco, Acre</p>
+    <p class="mb-0"><a class="link-warning" href="#topo">Voltar ao topo</a></p>
+  </footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
